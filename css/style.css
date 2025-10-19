@@ -1,0 +1,101 @@
+body {
+  background: #f7ecde;
+  font-family: Arial, sans-serif;
+  padding: 170px;
+  direction: ltr;
+}
+
+
+.book {
+   padding-bottom: 60px;
+   border-bottom:dotted black ;
+   color:orange;
+   text-align: center;
+   
+    
+
+}
+.book2 {
+   padding:20px;
+   color: #8fb161;
+   text-align: center;
+    
+
+}
+
+
+
+
+h1 {
+  text-align: center;
+  color: #6c63ff;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  margin-top: 15px;
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  
+}
+
+
+
+button:hover {
+  background: #5b54e4;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+th, td {
+  text-align: center;
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+th {
+  background: #f1f1f1;
+}
+
+.visit {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.delete {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+#msg {
+  color: red;
+  margin-top: 10px;
+ 
+  text-align: center;
+}
